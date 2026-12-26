@@ -1,0 +1,31 @@
+# Closed-source Rust + Tauri v2 + Vite/Svelte 5 source & build files
+crates/
+src-tauri/
+src/
+public/
+package.json
+package-lock.json
+Cargo.toml
+Cargo.lock
+vite.config.*
+svelte.config.*
+tsconfig.*
+node_modules/
+target/
+dist/
+
+# Internal planning, memory & local agent guardrails
+.agents/
+SPEC.md
+WORKFLOW.md
+AGENTS.md
+GLOSSARY.md
+log.md
+index.md
+docs/adr/
+*Roadmap*.md
+.env
+.env.*
+index.html
+DATA_FLOW.md
+ISSUES.md
