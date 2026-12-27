@@ -16,7 +16,11 @@ dist/
 
 # Internal planning, memory & local agent guardrails
 .agents/
+.hallmark/
 SPEC.md
+DESIGN.md
+FEATURE_MAP.md
+HANDOFF.md
 WORKFLOW.md
 AGENTS.md
 GLOSSARY.md
