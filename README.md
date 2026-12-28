@@ -65,7 +65,7 @@ Before you install, check the `SHA-256` file fingerprint on the [Releases](https
 
 ## For Security Reviewers
 
-* Read [SECURITY.md](./SECURITY.md) for the v0.1.1 security architecture, privacy boundaries, `SHA-256` verification steps, and vulnerability reporting policy.
+* Read [SECURITY.md](./SECURITY.md) for the v0.1.1 security guarantees, privacy boundaries, `SHA-256` verification steps, and vulnerability reporting policy.
 
 ## Support
 
