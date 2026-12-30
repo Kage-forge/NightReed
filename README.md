@@ -1,6 +1,6 @@
 # NightReed
 
-[![Version](https://img.shields.io/github/v/release/Kage-forge/NightReed?label=Version&color=0078D4)](https://github.com/Kage-forge/NightReed/releases/latest) ![Platform](https://img.shields.io/badge/Platform-Windows_10_%26_11-0078D4) ![Privacy](https://img.shields.io/badge/Privacy-Local--First-2EA44F) ![Installer](https://img.shields.io/badge/Installer-5.06_MB-5C6BC0) [![Updates](https://img.shields.io/badge/Updates-Signed-2EA44F)](https://github.com/Kage-forge/NightReed/blob/main/SECURITY.md) ![License](https://img.shields.io/badge/License-Free_Standalone-555555)
+[![Version](https://img.shields.io/github/v/release/Kage-forge/NightReed?label=Version&color=0078D4)](https://github.com/Kage-forge/NightReed/releases/latest) ![Platform](https://img.shields.io/badge/Platform-Windows_10_%26_11-0078D4) ![Privacy](https://img.shields.io/badge/Privacy-Local--First-2EA44F) ![Installer](https://img.shields.io/badge/Installer-5.06_MB-5C6BC0) [![Updates](https://img.shields.io/badge/Updates-Signed-2A9D8F)](https://github.com/Kage-forge/NightReed/blob/main/SECURITY.md) ![License](https://img.shields.io/badge/License-Free_Standalone-3B5B8C)
 
 NightReed is a local-first, private RSS, video, and podcast reader for Windows.
 
