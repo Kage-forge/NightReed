@@ -4,6 +4,8 @@ NightReed is a local-first, private RSS, video, and podcast reader for Windows.
 
 Your feeds, articles, watchlists, and downloaded episodes stay on your Windows PC. NightReed strips ads and hidden trackers before you read. It uses very little memory and disk space compared to heavy browser-based readers.
 
+**Platforms:** NightReed supports Windows 10 and 11 (64-bit) today. Linux and Android versions are planned.
+
 ![NightReed three-pane view in ShadowForge Dark theme](./assets/hero-dark.png)
 
 ## Why Choose NightReed?
@@ -67,6 +69,10 @@ Before you install, check the `SHA-256` file fingerprint on the [Releases](https
 ## For Security Reviewers
 
 * Read [SECURITY.md](./SECURITY.md) for the v0.2.1 security guarantees, privacy boundaries, `SHA-256` verification steps, and vulnerability reporting policy.
+
+## Feedback
+
+If a feed fails to parse or a workflow feels rough, open a [GitHub Issue](https://github.com/Kage-forge/NightReed/issues). You can also use Issues to vote on Linux and Android priorities.
 
 ## Support
 
