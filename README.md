@@ -1,8 +1,8 @@
 # NightReed
 
-NightReed is a local-first, private RSS and podcast reader for Windows.
+NightReed is a local-first, private RSS, video, and podcast reader for Windows.
 
-Your feeds, articles, and downloaded episodes stay on your Windows PC. NightReed strips ads and hidden trackers before you read. It uses very little memory and disk space compared to heavy browser-based readers.
+Your feeds, articles, watchlists, and downloaded episodes stay on your Windows PC. NightReed strips ads and hidden trackers before you read. It uses very little memory and disk space compared to heavy browser-based readers.
 
 ![NightReed three-pane view in ShadowForge Dark theme](./assets/hero-dark.png)
 
@@ -10,7 +10,7 @@ Your feeds, articles, and downloaded episodes stay on your Windows PC. NightReed
 
 | Feature | NightReed | Heavy Browser-Based Readers | Cloud-Only Readers |
 | :--- | :--- | :--- | :--- |
-| **Installer Size** | **4.86 MB** | 80 MB to 150 MB | Requires browser |
+| **Installer Size** | **5.05 MB** | 80 MB to 150 MB | Requires browser |
 | **Memory and Disk Use** | **Very low** (uses built-in OS tools) | Heavy (bundles a full browser) | Depends on browser tabs |
 | **Privacy and Offline Access** | **Local-first with zero usage data collection** | Varies by app | Requires cloud account |
 | **Access** | **Free, standalone Windows app** | Varies by app | Often paywalled |
@@ -23,23 +23,24 @@ Your feeds, articles, and downloaded episodes stay on your Windows PC. NightReed
 
 ## Key Benefits
 
+* **Compact and Comfortable View:** Switch reading density in one click to fit more headlines on your screen.
+* **Feed Health Check:** Spot broken or quiet feeds in one view with zero extra background traffic.
+* **Plain-English Rules and Smartfeeds:** Filter, star, tag, hide, or trigger Windows alerts with simple word pickers and live match previews. No coding is needed.
+* **Smart Link Support:** Paste YouTube channels, Bluesky handles, Mastodon profiles, or GitHub release pages to subscribe directly. Import YouTube Takeout lists in seconds.
+* **Universal Watchlist:** Track ongoing series, software releases, or favorite topics in one clean board. Import lists from text, CSV, AniList, or MyAnimeList with automatic alternate title matching.
+* **Privacy-First Video Previews:** Click YouTube previews to open videos in your default browser with zero embedded trackers.
+* **Private Site Sign-In:** Sign in to member-only sites in an isolated window. When you close the window, NightReed clears the temporary session.
 * **Fast Three-Pane Reading and Themes:** Read your local library quickly with three built-in themes: ShadowForge Dark, Obsidian Ronin, and Light.
-* **Safe Library Cleanup with Undo:** Delete folders without losing feeds or posts. Delete single posts with Undo, or clear read posts while protecting starred items and saved files.
-* **Custom Feed Names That Stay Put:** Rename any folder, feed, or smart folder. Your custom feed names stay untouched on every refresh and cloud sync.
-* **Tray Notification Restore:** When you click an active Windows notification, NightReed comes back to the front and respects your privacy lock.
-* **Clearer Feed Status Messages:** When a site limits traffic, pauses briefly, or asks for a browser check, NightReed shows a plain message.
-* **Large Podcast and Archive Feeds:** Subscribe to large feeds up to 20 MB and track audio episode and attachment downloads with live progress bars.
-* **Simple Download Folder Controls:** NightReed saves files to `Downloads\NightReed` by default with one-click **Change Folder**, **Open Folder**, and **Show in Folder** buttons.
-* **Built-In Signed Updates:** Check for updates inside **About**, watch the live download progress bar, and install new versions in one click.
-* **Single-Window System Tray:** Keep NightReed running in your system tray. When you open a shortcut again, NightReed focuses your existing window instead of opening duplicates.
-* **Full Article Reader and Member Sign-In:** Fetch full articles on demand, or click **Open Original** on sites that require a browser check. Use the isolated sign-in window for member-only feeds.
-* **Smart Organization and Instant Search:** Organize posts with smart folders, custom filter rules, and tags. Search your entire local library in moments.
-* **Flexible Sync, Offline Mode, and Privacy Lock:** Sync optionally with your own Miniflux or FreshRSS server. Switch to Offline Mode in one click, and protect your library with Master Passphrase Lock.
+* **Safe Library Cleanup with Undo:** Delete folders without losing feeds or posts. Undo deleted posts, or clear read posts while protecting starred items and saved files.
+* **Podcast and File Downloads:** Subscribe to large feeds up to 20 MB and save files to `Downloads\NightReed` with live progress bars.
+* **Built-In Signed Updates:** Check for updates inside **About**, watch the live progress bar, and install new versions in one click.
+* **Full Article Reader and Fast Search:** Fetch full articles on demand, rename any feed or folder, and search your entire local library in moments.
+* **Flexible Sync, Offline Mode, and Privacy Lock:** Sync optionally with your own Miniflux or FreshRSS server. Pause all network traffic in one click, or lock your library with a Master Passphrase.
 
 ## How to Install (Windows 10 and 11)
 
 1. Open the [Releases](https://github.com/Kage-forge/NightReed/releases) page.
-2. Download **NightReed_0.1.1_x64-setup.exe** (4.86 MB).
+2. Download **NightReed_0.2.0_x64-setup.exe** (5.05 MB).
 3. Double-click the file to install NightReed without administrator rights.
 4. Open **NightReed** from your Start Menu and add your first feed.
 
@@ -47,7 +48,7 @@ Your feeds, articles, and downloaded episodes stay on your Windows PC. NightReed
 
 * **Navigate Articles (`J` / `K` or Up / Down):** Move through your article list without touching the mouse.
 * **Jump and Scroll (`Home` / `End`, `Page Up` / `Page Down`):** Jump to the first or last post, or scroll the active pane smoothly.
-* **Rename Items (`F2`):** Rename the selected folder, feed, or smart folder right in the sidebar.
+* **Rename Items (`F2`):** Rename the selected folder, feed, or smartfeed right in the sidebar.
 * **Mark Read or Star (`M` / `S`):** Mark posts read or star favorites to keep them saved.
 * **Fast Local Search (`F3` / `Ctrl+F3`):** Search inside one feed or across your entire local library.
 * **Switch Layouts (`Alt+1` to `Alt+3`):** Switch between 3-Pane Vertical, Horizontal Split, and Newspaper Stream.
@@ -65,7 +66,7 @@ Before you install, check the `SHA-256` file fingerprint on the [Releases](https
 
 ## For Security Reviewers
 
-* Read [SECURITY.md](./SECURITY.md) for the v0.1.1 security guarantees, privacy boundaries, `SHA-256` verification steps, and vulnerability reporting policy.
+* Read [SECURITY.md](./SECURITY.md) for the v0.2.0 security guarantees, privacy boundaries, `SHA-256` verification steps, and vulnerability reporting policy.
 
 ## Support
 

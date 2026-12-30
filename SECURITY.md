@@ -1,31 +1,32 @@
-# Security Policy and Verification (v0.1.1)
+# Security Policy
 
 NightReed is a free, standalone Windows desktop application designed around local-first storage, strict privilege boundaries, and verifiable release artifacts.
 
-## Core Security Guarantees
+## Privacy and Data Guarantees
 
-1. **Local-First Storage and Zero Tracking:** Your feeds, articles, settings, and downloaded files stay on your Windows PC. NightReed collects zero telemetry, zero analytics, and zero crash reports, and requires zero accounts. Optional self-hosted sync (Miniflux and FreshRSS) connects only when you configure it.
-2. **Native Windows Credential Protection:** Saved site sessions and optional sync credentials are encrypted using native Windows current-user protection rather than stored in plaintext. Decrypted credentials are cleared from memory after use.
-3. **Responsive Master Passphrase Lock:** Optional Master Passphrase Lock uses strong password-based key derivation and enforces a fail-closed in-app barrier. Locking clears visible reading state, blocks protected actions and media loads, and pauses background tasks. Background cloud syncs never hold the main application lock during network requests, so Master Passphrase Lock and window close stay immediately responsive even during slow or stalled syncs. Clicking a Windows notification or launching a second app shortcut focuses the existing window without bypassing an active lock.
-4. **Honest Lock Scope:** Local feed and article storage is not full-database disk encryption in `v0.1.1`. Users who need encryption at rest for local reading data should enable OS-level full-disk encryption (such as Windows BitLocker).
-5. **Isolated Temporary Sign-In Windows:** Member-only site sign-in runs inside a temporary, isolated browser window separated from the main reading view and app controls. Temporary sign-in profiles are wiped on capture, window close, lock activation, startup cleanup, and before installing updates.
-6. **Fail-Closed Offline Mode and Network Safety:** Offline Mode halts all outbound network traffic immediately. If local settings cannot be read or are damaged, NightReed fails closed and keeps network traffic blocked by default. Outbound requests allow only standard `http` and `https` links, block private-network and loopback redirects by default, strip authentication headers on cross-origin redirects or protocol downgrades, and enforce strict size limits on feeds (up to `20 MB`), articles (`5 MB`), images and OPML imports (`10 MB`), and downloaded attachments (`100 MB`). Ingested feed and article HTML is sanitized to strip scripts, frames, forms, inline handlers, tracking pixels, and tracking parameters, while remote media loads pass through an authenticated local media proxy with content-type verification.
-7. **Non-Destructive Cleanup and Safe Folder Access:** Deleting single posts, bulk read posts, or folders inside NightReed never deletes saved files in your downloads folder. Opening your downloads folder or highlighting a saved file strictly uses your persisted downloads folder setting, rejects path traversal, relative paths, network shares, reserved Windows device names, and symlink escapes, and only highlights files in File Explorer without executing them.
-8. **Signed Updates and Rollback Protection:** Built-in updates use HTTPS-only downloads, cryptographic signature verification, and version-rollback protection. Update checks and installs fail closed while locked or in Offline Mode, and active temporary sign-in sessions are wiped before launching the Windows installer.
+1. **Local-First Storage:** Your feeds, articles, watchlists, settings, and downloaded files stay on your Windows PC. NightReed collects zero usage tracking, zero telemetry, zero analytics, and zero crash reports, and requires no vendor account. Optional self-hosted sync (Miniflux and FreshRSS) connects only when you configure it. Video previews open in your default browser rather than embedding third-party video players.
+2. **Credential and Session Protection:** Saved site sessions and optional sync credentials are protected using native Windows current-user encryption rather than stored in plaintext, and decrypted values are cleared from memory after use. Member-only site sign-in runs inside a temporary, isolated browser window separated from normal app reading and blocked from accessing local app controls. Temporary sign-in profiles are wiped on capture, window close, lock activation, startup cleanup, and before installing updates.
+3. **Fail-Closed Safety Defaults:**
+   - **Offline Mode:** Offline Mode halts all outbound network traffic immediately, including private site sign-in. If local settings cannot be read or are damaged, NightReed fails closed and keeps outbound network traffic blocked by default.
+   - **Master Passphrase Lock:** Optional Master Passphrase Lock immediately locks local views, blocks protected actions, background notifications, and remote media loads, and stays responsive during slow network operations. Clicking a Windows notification or launching a second app shortcut focuses the existing window without bypassing an active lock. Local reading storage is not full-database disk encryption in `v0.2.0`; users who need encryption at rest should enable OS-level full-disk encryption (such as Windows BitLocker).
+   - **Network, Input, and Content Protections:** Outbound requests allow only standard `http` and `https` links, block private-network and loopback redirects by default, strip authentication headers on cross-origin redirects or protocol downgrades, and enforce strict size and nesting bounds against malformed or oversized feeds, articles, OPML files, and watchlist imports. Ingested feed and article HTML is sanitized to strip scripts, frames, forms, inline handlers, tracking pixels, and tracking parameters, while remote media loads pass through an authenticated local media proxy with content-type verification.
+   - **Safe Download Handling:** Downloaded attachments neutralize risky Windows file types, reject symlink or junction escapes, commit files atomically, and mark downloaded files as originating from the web.
+4. **Non-Destructive Local Operations:** Removing single posts, bulk read posts, folders, or watchlist items inside NightReed never deletes saved files in your user folders. Opening your downloads folder or highlighting a saved file strictly uses your persisted folder setting, rejects path traversal, relative paths, network shares, reserved Windows device names, and symlink escapes, and only highlights files in File Explorer without executing them. If NightReed opens a local database file created by a newer version of the app, it refuses safely without altering the file.
 
-## Dependency Hygiene
+## Dependency and Build Hygiene
 
-Dependencies are audited before every release with zero known exploitable vulnerabilities targeting Windows.
+* **Dependency Audits:** Dependencies are audited before every release with zero known exploitable vulnerabilities targeting Windows.
+* **Build Hygiene:** Release binaries (`nightreed.exe` and `NightReed_0.2.0_x64-setup.exe`) are checked before publishing to confirm local build paths and personal identifiers are redacted.
+* **Signed Updates:** Built-in app updates use HTTPS-only downloads, are verified against signed release manifests before installation, enforce version-rollback protection, and fail closed while locked or in Offline Mode.
 
-## Verifying Release Integrity (v0.1.1)
+## Verifying Release Integrity (`v0.2.0`)
 
-* **Installer filename:** `NightReed_0.1.1_x64-setup.exe` (`4.86 MB`)
-* **Expected SHA-256:** `315C5E6771F761AF0FFBF6A257101C090DFBB4B2BD1B0E2FFC8F70088BD5D610`
-* **Updater signing artifacts:** `NightReed_0.1.1_x64-setup.exe.sig` and `latest.json`
-* **Build path-redaction assurance:** Verified zero local machine paths or personal usernames embedded in `NightReed_0.1.1_x64-setup.exe` or standalone `nightreed.exe`
+* **Release File:** `NightReed_0.2.0_x64-setup.exe` (`5.05 MB`)
+* **SHA-256:** `D08D620461E658C867A0FF9418BB8BB2DC18A1EFACD4BE661DAB63659979903F`
+* **Updater Signing Artifacts:** `NightReed_0.2.0_x64-setup.exe.sig` and `latest.json`
 
 ```powershell
-Get-FileHash .\NightReed_0.1.1_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\NightReed_0.2.0_x64-setup.exe -Algorithm SHA256
 ```
 
 ## Reporting a Vulnerability
