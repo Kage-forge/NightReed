@@ -10,7 +10,7 @@ Your feeds, articles, watchlists, and downloaded episodes stay on your Windows P
 
 | Feature | NightReed | Heavy Browser-Based Readers | Cloud-Only Readers |
 | :--- | :--- | :--- | :--- |
-| **Installer Size** | **5.05 MB** | 80 MB to 150 MB | Requires browser |
+| **Installer Size** | **5.06 MB** | 80 MB to 150 MB | Requires browser |
 | **Memory and Disk Use** | **Very low** (uses built-in OS tools) | Heavy (bundles a full browser) | Depends on browser tabs |
 | **Privacy and Offline Access** | **Local-first with zero usage data collection** | Varies by app | Requires cloud account |
 | **Access** | **Free, standalone Windows app** | Varies by app | Often paywalled |
@@ -29,7 +29,7 @@ Your feeds, articles, watchlists, and downloaded episodes stay on your Windows P
 * **Smart Link Support:** Paste YouTube channels, Bluesky handles, Mastodon profiles, or GitHub release pages to subscribe directly. Import YouTube Takeout lists in seconds.
 * **Universal Watchlist:** Track ongoing series, software releases, or favorite topics in one clean board. Import lists from text, CSV, AniList, or MyAnimeList with automatic alternate title matching.
 * **Privacy-First Video Previews:** Click YouTube previews to open videos in your default browser with zero embedded trackers.
-* **Private Site Sign-In:** Sign in to member-only sites in an isolated window. When you close the window, NightReed clears the temporary session.
+* **Private Site Sign-In:** Sign in to member-only sites in a side-by-side isolated window. When you close the window or turn on Offline Mode, NightReed clears the temporary session right away.
 * **Fast Three-Pane Reading and Themes:** Read your local library quickly with three built-in themes: ShadowForge Dark, Obsidian Ronin, and Light.
 * **Safe Library Cleanup with Undo:** Delete folders without losing feeds or posts. Undo deleted posts, or clear read posts while protecting starred items and saved files.
 * **Podcast and File Downloads:** Subscribe to large feeds up to 20 MB and save files to `Downloads\NightReed` with live progress bars.
@@ -40,7 +40,7 @@ Your feeds, articles, watchlists, and downloaded episodes stay on your Windows P
 ## How to Install (Windows 10 and 11)
 
 1. Open the [Releases](https://github.com/Kage-forge/NightReed/releases) page.
-2. Download **NightReed_0.2.0_x64-setup.exe** (5.05 MB).
+2. Download **NightReed_0.2.1_x64-setup.exe** (5.06 MB).
 3. Double-click the file to install NightReed without administrator rights.
 4. Open **NightReed** from your Start Menu and add your first feed.
 
@@ -66,7 +66,7 @@ Before you install, check the `SHA-256` file fingerprint on the [Releases](https
 
 ## For Security Reviewers
 
-* Read [SECURITY.md](./SECURITY.md) for the v0.2.0 security guarantees, privacy boundaries, `SHA-256` verification steps, and vulnerability reporting policy.
+* Read [SECURITY.md](./SECURITY.md) for the v0.2.1 security guarantees, privacy boundaries, `SHA-256` verification steps, and vulnerability reporting policy.
 
 ## Support
 
